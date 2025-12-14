@@ -1,0 +1,52 @@
+body {
+    margin: 0;
+    padding: 20px 0 40px 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f0f0f0;
+}
+/* Tablero */
+table {
+    border-collapse: collapse;
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+td {
+    background-image: url('img/terreno.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    width: 72px;
+    height: 72px;
+    border: 2px solid #000;
+    text-align: center;
+    vertical-align: middle;
+}
+/* Ajuste tamaño imagenes */
+td img {
+    width: 64px;
+    height: 64px;
+    display: block;
+    margin: auto;
+}
+/* Tablero completo diseño responsivo y centrado */
+#idJuego {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+#idDado {
+    width: 80px;
+    height: 80px;
+}
+/* Estilo para las celdas de movimiento posible */
+.movimiento-posible {
+    border: 3px solid red;
+    cursor: pointer;
+    box-shadow: 0 0 5px red;
+}
